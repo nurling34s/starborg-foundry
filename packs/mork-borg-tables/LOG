@@ -1,0 +1,11 @@
+2026/01/07-17:17:46.507 50a8 Recovering log #499
+2026/01/07-17:17:46.508 50a8 Level-0 table #501: started
+2026/01/07-17:17:46.509 50a8 Level-0 table #501: 2274 bytes OK
+2026/01/07-17:17:46.511 50a8 Delete type=0 #499
+2026/01/07-17:17:46.511 50a8 Delete type=3 #498
+2026/01/07-17:18:01.640 5ab4 Compacting 1@0 + 1@1 files
+2026/01/07-17:18:01.645 5ab4 Generated table #503@0: 660 keys, 100575 bytes
+2026/01/07-17:18:01.645 5ab4 Compacted 1@0 + 1@1 files => 100575 bytes
+2026/01/07-17:18:01.645 5ab4 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/01/07-17:18:01.645 5ab4 Delete type=2 #491
+2026/01/07-17:18:01.645 5ab4 Delete type=2 #501
